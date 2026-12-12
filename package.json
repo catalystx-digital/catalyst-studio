@@ -174,7 +174,7 @@
     "@storybook/addon-docs": "^10.6.0",
     "@storybook/addon-onboarding": "^10.6.0",
     "@storybook/addon-vitest": "^10.6.0",
-    "@storybook/nextjs": "^10.6.0",
+    "@storybook/nextjs": "^11.0.5",
     "@tailwindcss/forms": "^0.5.9",
     "@tailwindcss/typography": "^0.5.20",
     "@testing-library/jest-dom": "^6.6.4",
